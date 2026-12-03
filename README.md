@@ -1,3 +1,5 @@
+![Amanda Sampaio — Python, Dados e Inteligência Artificial](banner.png)
+
 ## `$ whoami`
 
 Estudo **Análise e Desenvolvimento de Sistemas na PUCRS** e **Inteligência Artificial na UFMS**. Neste perfil, reúno exercícios de programação e projetos de análise e visualização de dados.
