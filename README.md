@@ -1,10 +1,11 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-banner-dark.svg">
-    <img src="assets/portfolio-banner-light.svg" width="960" alt="Amanda Sampaio — Portfólio de TI. Programação, dados e inteligência artificial.">
-  </picture>
+  <a href="https://github.com/amandasampaiosa">
+    <img src="assets/banner-dark.svg" width="960" alt="Amanda Sampaio — Animated VISUAL.MAP: science, health and technology">
+  </a>
   <br>
   <img src="assets/terminal-typing.svg" width="660" alt="Estudando Python, dados e inteligência artificial">
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=amandasampaiosa&amp;style=flat&amp;color=f78ca0&amp;label=profile+views" alt="Profile views">
   <br>
   <a href="https://amanda-sampaio-portfolio.dressymarch8.chatgpt.site"><kbd>Ver portfólio interativo</kbd></a>
 </div>
