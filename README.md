@@ -3,6 +3,8 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-banner-dark.svg">
     <img src="assets/portfolio-banner-light.svg" width="960" alt="Amanda Sampaio — Portfólio de TI. Programação, dados e inteligência artificial.">
   </picture>
+
+
 </div>
 <div align="center">
   <a href="https://github.com/amandasampaiosa">
