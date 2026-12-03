@@ -8,7 +8,7 @@
 </div>
 <div align="center">
   <a href="https://github.com/amandasampaiosa">
-    <img src="assets/banner-dark.svg" width="960" alt="Amanda Sampaio — Animated VISUAL.MAP: science, health and technology">
+    <img src="assets/visual-map-simbolos.svg" width="960" alt="VISUAL.MAP em partículas com DNA, chip de IA, molécula, coração e código">
   </a>
   <br>
   <img src="https://komarev.com/ghpvc/?username=amandasampaiosa&amp;style=flat&amp;color=f78ca0&amp;label=profile+views" alt="Profile views">
