@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="276" viewBox="0 0 1120 276" role="img" aria-labelledby="title">
+<title id="title">Python em 3 repositórios. Matplotlib e HTML em 1 repositório cada.</title>
+<style>
+  .surface { fill: #f4eefb; stroke: #ddcfee; }
+  .title { fill: #221934; }
+  .text { fill: #4a3863; }
+  .track { fill: #e8dcf6; }
+  .bar { fill: #7650bb; }
+  @media (prefers-color-scheme: dark) {
+    .surface { fill: #251b36; stroke: #4d3c61; }
+    .title { fill: #f5ebff; }
+    .text { fill: #e1d0f0; }
+    .track { fill: #3e2e52; }
+    .bar { fill: #bd9cf5; }
+  }
+</style>
+<rect class="surface" x="1" y="1" width="1118" height="274" rx="22" stroke-width="2"/>
+<text class="title" x="38" y="55" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">Tecnologias nos projetos públicos</text>
+<g class="text" font-family="monospace" font-size="25">
+  <text x="39" y="115">Python</text>
+  <text x="39" y="173">Matplotlib</text>
+  <text x="39" y="231">HTML</text>
+  <text x="1065" y="115">3</text>
+  <text x="1065" y="173">1</text>
+  <text x="1065" y="231">1</text>
+</g>
+<g class="track">
+  <rect x="266" y="96" width="768" height="22" rx="11"/>
+  <rect x="266" y="154" width="768" height="22" rx="11"/>
+  <rect x="266" y="212" width="768" height="22" rx="11"/>
+</g>
+<g class="bar">
+  <rect x="266" y="96" width="768" height="22" rx="11"/>
+  <rect x="266" y="154" width="256" height="22" rx="11"/>
+  <rect x="266" y="212" width="256" height="22" rx="11"/>
+</g>
+</svg>

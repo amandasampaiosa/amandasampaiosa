@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="780" height="58" viewBox="0 0 780 58" role="img" aria-labelledby="title">
+<title id="title">Estudando e criando com Python, dados e inteligência artificial.</title>
+<style>
+  .typing { animation: reveal 2s steps(37, end) both; }
+  @keyframes reveal { from { width: 0; } to { width: 645px; } }
+  @media (prefers-reduced-motion: reduce) { .typing { animation: none; } }
+</style>
+<defs><clipPath id="typed"><rect class="typing" x="102" y="0" width="645" height="58"/></clipPath></defs>
+<rect x="1" y="1" width="778" height="56" rx="14" fill="#21182f" stroke="#584472" stroke-width="2"/>
+<text x="34" y="37" fill="#d8bbff" font-family="monospace" font-size="23" font-weight="700">~ $</text>
+<text x="102" y="37" fill="#f8eaff" font-family="monospace" font-size="23" clip-path="url(#typed)">estudando Python, dados e IA</text>
+</svg>

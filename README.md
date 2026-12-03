@@ -1,10 +1,41 @@
-![Amanda Sampaio — Python, Dados e Inteligência Artificial](banner.png)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-banner-dark.svg">
+    <img src="assets/portfolio-banner-light.svg" width="960" alt="Amanda Sampaio — Portfólio de TI. Programação, dados e inteligência artificial.">
+  </picture>
+  <br>
+  <img src="assets/terminal-typing.svg" width="660" alt="Estudando Python, dados e inteligência artificial">
+  <br>
+  <a href="https://amanda-sampaio-portfolio.dressymarch8.chatgpt.site"><kbd>Ver portfólio interativo</kbd></a>
+</div>
 
-<a href="https://amanda-sampaio-portfolio.dressymarch8.chatgpt.site"><kbd>Ver portfólio</kbd></a>
+---
 
 ## `$ whoami`
 
-Estudo **Análise e Desenvolvimento de Sistemas na PUCRS** e **Inteligência Artificial na UFMS**. Neste perfil, reúno exercícios de programação e projetos de análise e visualização de dados.
+<p align="center">
+  <img src="assets/whoami-terminal.svg" width="960" alt="Amanda Sampaio. Estudo Análise e Desenvolvimento de Sistemas na PUCRS e Inteligência Artificial na UFMS. Tenho interesse em aplicações de IA na saúde.">
+</p>
+
+## `$ cat tech-stack.yaml`
+
+<table>
+  <thead>
+    <tr><th colspan="2" align="left"><code>amandasampaiosa:~$ cat tech-stack.yaml</code></th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top"><code>├─ programação</code><br><br><strong>Python</strong><br>Lógica de programação, funções e matrizes</td>
+      <td width="50%" valign="top"><code>├─ análise_de_dados</code><br><br><strong>CSV · Matplotlib</strong><br>Estatística descritiva e visualização de dados</td>
+    </tr>
+    <tr>
+      <td valign="top"><code>├─ desenvolvimento_web</code><br><br><strong>HTML</strong><br>Estrutura de páginas</td>
+      <td valign="top"><code>╰─ versionamento</code><br><br><strong>Git · GitHub</strong><br>Controle de versão e organização de repositórios</td>
+    </tr>
+  </tbody>
+</table>
+
+---
 
 ## `$ ls projetos`
 
@@ -15,8 +46,18 @@ Estudo **Análise e Desenvolvimento de Sistemas na PUCRS** e **Inteligência Art
 | **[Programas de ADS — PUCRS](https://github.com/amandasampaiosa/Programas-ADS-PUCRS)** | Exercícios da disciplina de Lógica de Programação em Python. |
 | **[Olá, Mundo!](https://github.com/amandasampaiosa/Ola-Mundo)** | Primeiro repositório do curso de Git e GitHub, com uma página HTML de exemplo. |
 
-## `$ cat tecnologias`
+<p align="center">
+  <img src="assets/tecnologias-nos-repositorios.svg" width="960" alt="Python em 3 repositórios públicos. Matplotlib e HTML em 1 repositório cada.">
+</p>
 
-`Python` · `Matplotlib` · `HTML` · `Git` · `GitHub`
+---
 
-[LinkedIn](https://www.linkedin.com/in/amanda-sampaio-99421a272)
+## `$ connect --socials`
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/amanda-sampaio-99421a272"><kbd>LinkedIn</kbd></a>
+  &nbsp;
+  <a href="https://amanda-sampaio-portfolio.dressymarch8.chatgpt.site"><kbd>Portfólio</kbd></a>
+</p>
+
+<p align="center"><sub>Macapá, AP · @amandasampaiosa</sub></p>
